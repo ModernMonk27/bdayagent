@@ -1,0 +1,6 @@
+{
+  "/api/chat/clone/route": "app/api/chat/clone/route.js",
+  "/api/chat/direct/route": "app/api/chat/direct/route.js",
+  "/experience/page": "app/experience/page.js",
+  "/page": "app/page.js"
+}
